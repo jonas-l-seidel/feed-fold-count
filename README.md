@@ -1,0 +1,1 @@
+Neovim foldexpr helper written in Lua that opens a feed reader SQLite DB path and reports unread summary counts using UTC timestamps only.
